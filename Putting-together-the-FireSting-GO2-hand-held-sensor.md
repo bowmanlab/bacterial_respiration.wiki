@@ -14,7 +14,7 @@ Remove black caps from both ends of the fiber-optic cable.
 
 Remove red cap from the sensor.
 
-![](https://github.com/bowmanlab/bacterial_respiration/blob/master/fireSting_photos/connecting_sensor2.jpg)
+![](https://github.com/bowmanlab/bacterial_respiration/blob/master/fireSting_photos/removingcap2.jpg)
 
 Insert cable into sensor.
 
